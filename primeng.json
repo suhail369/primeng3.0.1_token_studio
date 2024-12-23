@@ -63,7 +63,7 @@
       },
       "800": {
         "$type": "color",
-        "$value": "#004B73"
+        "$value": "#015A8A"
       },
       "900": {
         "$type": "color",
@@ -1511,7 +1511,7 @@
     "primary": {
       "color": {
         "$type": "color",
-        "$value": "{primary.500}"
+        "$value": "{primary.700}"
       },
       "contrast": {
         "color": {
