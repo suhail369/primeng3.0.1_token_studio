@@ -28,7 +28,7 @@
         }
       }
     },
-    "emerald": {
+    "wdoc": {
       "50": {
         "$type": "color",
         "$value": "#ecfdf5"
@@ -1045,47 +1045,47 @@
     "primary": {
       "50": {
         "$type": "color",
-        "$value": "{emerald.50}"
+        "$value": "{wdoc.50}"
       },
       "100": {
         "$type": "color",
-        "$value": "{emerald.100}"
+        "$value": "{wdoc.100}"
       },
       "200": {
         "$type": "color",
-        "$value": "{emerald.200}"
+        "$value": "{wdoc.200}"
       },
       "300": {
         "$type": "color",
-        "$value": "{emerald.300}"
+        "$value": "{wdoc.300}"
       },
       "400": {
         "$type": "color",
-        "$value": "{emerald.400}"
+        "$value": "{wdoc.400}"
       },
       "500": {
         "$type": "color",
-        "$value": "{emerald.500}"
+        "$value": "{wdoc.500}"
       },
       "600": {
         "$type": "color",
-        "$value": "{emerald.600}"
+        "$value": "{wdoc.600}"
       },
       "700": {
         "$type": "color",
-        "$value": "{emerald.700}"
+        "$value": "{wdoc.700}"
       },
       "800": {
         "$type": "color",
-        "$value": "{emerald.800}"
+        "$value": "{wdoc.800}"
       },
       "900": {
         "$type": "color",
-        "$value": "{emerald.900}"
+        "$value": "{wdoc.900}"
       },
       "950": {
         "$type": "color",
-        "$value": "{emerald.950}"
+        "$value": "{wdoc.950}"
       }
     },
     "anchor": {
@@ -1212,8 +1212,6 @@
           "$value": "{primary.color}"
         },
         "offset": {
-          "$type": "borderWidth",
-          "$value": "2",
           "stroke": {
             "$type": "border",
             "$value": {
@@ -1221,7 +1219,9 @@
               "width": "{focus.ring.offset}",
               "style": "solid"
             }
-          }
+          },
+          "$type": "borderWidth",
+          "$value": "2"
         },
         "shadow": {
           "$type": "boxShadow",
@@ -21617,17 +21617,6 @@
         "border.radius.md": "0437a570c5da0120838e6512598bdd8d4971906e",
         "border.radius.lg": "81ed47d46f24d29220522a73904043300daf5c28",
         "border.radius.xl": "7b8963f37884ff90cc7d2f6b7f1182b148a9fac8",
-        "emerald.50": "272abebf91164660975cd057cff77524748250d3",
-        "emerald.100": "1d3323f77320b54bd46506abe9a9201d1c9efb9b",
-        "emerald.200": "21a4c621e1595499d6f6a7e6d493647455b148f1",
-        "emerald.300": "86fa66cb36556bf696d5f9a908f49bded32447f4",
-        "emerald.400": "b6cacb2fae36118a0732555a478c046e31e38b23",
-        "emerald.500": "3144ac5074e3ef2c0b05355bd28889bfc71e2b9e",
-        "emerald.600": "4bc9ff67211bbbe319dc6ecdf3114e5bdc43f1c3",
-        "emerald.700": "86bd8a3ff2629f4eace25638a22481ac90878e72",
-        "emerald.800": "bac579337a0ecacb64d3b526fc9a1f022df6da4a",
-        "emerald.900": "b6ad2f03fb6e4f119c1ee333a4be9a3a2222ba71",
-        "emerald.950": "633e21d97f2629376c16dc1febb0844447548284",
         "green.50": "6df7afc558e27044d30aab9e2f1d1ef106de8f0f",
         "green.100": "ac6dd62d4442426e684689ffd4ae51c9b4290c93",
         "green.200": "c1c4c0c32d6b0c71c306d056057c4018c19291fd",
@@ -23333,7 +23322,18 @@
         "app.sm.font.size": "2545a7fa4653dee11e20d84387126f259f2381b2",
         "app.sm.line.height": "4d98af73d34af1b19f4223518e2eee439abb7ba7",
         "app.lg.font.size": "3dd691a35c57497c40f3f8638d074ca8e4500b0e",
-        "app.lg.line.height": "c907d03d3d3e6186c594c99fbfd2f398df4c8a04"
+        "app.lg.line.height": "c907d03d3d3e6186c594c99fbfd2f398df4c8a04",
+        "wdoc.50": "272abebf91164660975cd057cff77524748250d3",
+        "wdoc.100": "1d3323f77320b54bd46506abe9a9201d1c9efb9b",
+        "wdoc.200": "21a4c621e1595499d6f6a7e6d493647455b148f1",
+        "wdoc.300": "86fa66cb36556bf696d5f9a908f49bded32447f4",
+        "wdoc.400": "b6cacb2fae36118a0732555a478c046e31e38b23",
+        "wdoc.500": "3144ac5074e3ef2c0b05355bd28889bfc71e2b9e",
+        "wdoc.600": "4bc9ff67211bbbe319dc6ecdf3114e5bdc43f1c3",
+        "wdoc.700": "86bd8a3ff2629f4eace25638a22481ac90878e72",
+        "wdoc.800": "bac579337a0ecacb64d3b526fc9a1f022df6da4a",
+        "wdoc.900": "b6ad2f03fb6e4f119c1ee333a4be9a3a2222ba71",
+        "wdoc.950": "633e21d97f2629376c16dc1febb0844447548284"
       }
     },
     {
@@ -23907,17 +23907,6 @@
         "border.radius.md": "0437a570c5da0120838e6512598bdd8d4971906e",
         "border.radius.lg": "81ed47d46f24d29220522a73904043300daf5c28",
         "border.radius.xl": "7b8963f37884ff90cc7d2f6b7f1182b148a9fac8",
-        "emerald.50": "272abebf91164660975cd057cff77524748250d3",
-        "emerald.100": "1d3323f77320b54bd46506abe9a9201d1c9efb9b",
-        "emerald.200": "21a4c621e1595499d6f6a7e6d493647455b148f1",
-        "emerald.300": "86fa66cb36556bf696d5f9a908f49bded32447f4",
-        "emerald.400": "b6cacb2fae36118a0732555a478c046e31e38b23",
-        "emerald.500": "3144ac5074e3ef2c0b05355bd28889bfc71e2b9e",
-        "emerald.600": "4bc9ff67211bbbe319dc6ecdf3114e5bdc43f1c3",
-        "emerald.700": "86bd8a3ff2629f4eace25638a22481ac90878e72",
-        "emerald.800": "bac579337a0ecacb64d3b526fc9a1f022df6da4a",
-        "emerald.900": "b6ad2f03fb6e4f119c1ee333a4be9a3a2222ba71",
-        "emerald.950": "633e21d97f2629376c16dc1febb0844447548284",
         "green.50": "6df7afc558e27044d30aab9e2f1d1ef106de8f0f",
         "green.100": "ac6dd62d4442426e684689ffd4ae51c9b4290c93",
         "green.200": "c1c4c0c32d6b0c71c306d056057c4018c19291fd",
@@ -25623,7 +25612,18 @@
         "app.sm.font.size": "2545a7fa4653dee11e20d84387126f259f2381b2",
         "app.sm.line.height": "4d98af73d34af1b19f4223518e2eee439abb7ba7",
         "app.lg.font.size": "3dd691a35c57497c40f3f8638d074ca8e4500b0e",
-        "app.lg.line.height": "c907d03d3d3e6186c594c99fbfd2f398df4c8a04"
+        "app.lg.line.height": "c907d03d3d3e6186c594c99fbfd2f398df4c8a04",
+        "wdoc.50": "272abebf91164660975cd057cff77524748250d3",
+        "wdoc.100": "1d3323f77320b54bd46506abe9a9201d1c9efb9b",
+        "wdoc.200": "21a4c621e1595499d6f6a7e6d493647455b148f1",
+        "wdoc.300": "86fa66cb36556bf696d5f9a908f49bded32447f4",
+        "wdoc.400": "b6cacb2fae36118a0732555a478c046e31e38b23",
+        "wdoc.500": "3144ac5074e3ef2c0b05355bd28889bfc71e2b9e",
+        "wdoc.600": "4bc9ff67211bbbe319dc6ecdf3114e5bdc43f1c3",
+        "wdoc.700": "86bd8a3ff2629f4eace25638a22481ac90878e72",
+        "wdoc.800": "bac579337a0ecacb64d3b526fc9a1f022df6da4a",
+        "wdoc.900": "b6ad2f03fb6e4f119c1ee333a4be9a3a2222ba71",
+        "wdoc.950": "633e21d97f2629376c16dc1febb0844447548284"
       }
     }
   ],
