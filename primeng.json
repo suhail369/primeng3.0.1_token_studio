@@ -31,47 +31,47 @@
     "wdoc": {
       "50": {
         "$type": "color",
-        "$value": "#E8F7FF"
+        "$value": "#CCE6F3"
       },
       "100": {
         "$type": "color",
-        "$value": "#BEE8FF"
+        "$value": "#99CDE8"
       },
       "200": {
         "$type": "color",
-        "$value": "#95DAFF"
+        "$value": "#67B3DC"
       },
       "300": {
         "$type": "color",
-        "$value": "#6BCCFF"
+        "$value": "#349AD1"
       },
       "400": {
         "$type": "color",
-        "$value": "#42BDFF"
+        "$value": "#0181C5"
       },
       "500": {
         "$type": "color",
-        "$value": "#17A3EE"
+        "$value": "#00669C"
       },
       "600": {
         "$type": "color",
-        "$value": "#0181C5"
+        "$value": "#005785"
       },
       "700": {
         "$type": "color",
-        "$value": "#00669C"
+        "$value": "#00476D"
       },
       "800": {
         "$type": "color",
-        "$value": "#015A8A"
+        "$value": "#003856"
       },
       "900": {
         "$type": "color",
-        "$value": "#00314B"
+        "$value": "#002E46"
       },
       "950": {
         "$type": "color",
-        "$value": "#001A27"
+        "$value": "#002437"
       }
     },
     "green": {
